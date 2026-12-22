@@ -1,0 +1,21 @@
+{
+  "name": "rsvelte-vite-config-compiler-options-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "svelte-kit sync && rsvelte typecheck",
+    "typecheck:svelte-check": "svelte-kit sync && svelte-check",
+    "lint": "rsvelte lint",
+    "build": "vite build"
+  },
+  "devDependencies": {
+    "@rsvelte/cli": "0.9.0",
+    "@sveltejs/kit": "3.6.0",
+    "@sveltejs/vite-plugin-svelte": "^7.3.1",
+    "svelte": "5.63.0",
+    "svelte-check": "4.8.2",
+    "tsrs": "7.1.0",
+    "typescript": "6.0.3",
+    "vite": "^8.3.0"
+  }
+}

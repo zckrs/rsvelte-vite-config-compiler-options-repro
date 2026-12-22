@@ -1,0 +1,4 @@
+{
+  "rules": { "svelte/valid-compile": "error" },
+  "ignorePatterns": [".svelte-kit/**"]
+}
