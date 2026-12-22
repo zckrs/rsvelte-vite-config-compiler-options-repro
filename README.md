@@ -1,5 +1,7 @@
 # rsvelte: `compilerOptions` in `vite.config.ts` are not read
 
+Reproduction for [baseballyama/rsvelte#5592](https://github.com/baseballyama/rsvelte/issues/5592).
+
 SvelteKit 3 takes the Svelte options from the `sveltekit(...)` plugin in `vite.config.*` and refuses a `svelte.config.js`. `rsvelte typecheck` and `rsvelte lint` read `compilerOptions` from `svelte.config.*` only, so they report an `await` in markup although the project turns on `experimental.async`. svelte-check reports nothing on the same project.
 
 ```sh
